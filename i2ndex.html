@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Резюме | Олександр Технослав</title>
+    <style>
+        /* Завдання 2: Форматування за допомогою CSS */
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #1a1a1b; /* Темна тема, як у Discord/Steam */
+            color: #eeeeee;
+            line-height: 1.6;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        .resume-card {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #272729;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            border-left: 5px solid #3498db;
+        }
+
+        header {
+            border-bottom: 1px solid #3e3e42;
+            padding-bottom: 20px;
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            margin: 0;
+            color: #3498db;
+            font-size: 2.5rem;
+        }
+
+        .subtitle {
+            color: #9da5b4;
+            font-size: 1.1rem;
+            margin-top: 5px;
+        }
+
+        h2 {
+            color: #5dade2;
+            font-size: 1.5rem;
+            margin-top: 30px;
+            display: flex;
+            align-items: center;
+        }
+
+        h2::after {
+            content: "";
+            flex: 1;
+            margin-left: 15px;
+            height: 1px;
+            background: #3e3e42;
+        }
+
+        p {
+            margin: 10px 0;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .contact-link {
+            color: #3498db;
+            text-decoration: none;
+        }
+
+        .contact-link:hover {
+            text-decoration: underline;
+        }
+
+        .highlight {
+            color: #f39c12; /* Помаранчевий акцент */
+            font-weight: bold;
+        }
+
+        .footer {
+            margin-top: 40px;
+            font-size: 0.9rem;
+            color: #5c5c5c;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="resume-card">
+        <header>
+            <h1>Савчук Артем
+            
+            </h1>
+            <p class="subtitle">Junior Developer | Hardware Enthusiast | 3D Artist</p>
+            <p>
+                Email: <a href="mailto:alex.dev.forge@example.com" class="contact-link">alex.dev.forge@example.com</a><br>
+                Локація: Україна
+            </p>
+        </header>
+
+        <section>
+            <h2>Про себе</h2>
+            <p>
+                Я — розробник-початківець із глибоким інтересом до низькорівневого програмування та системної продуктивності. 
+                Моє захоплення вивчення архітектури процесорів, що логічно привело мене до <span class="highlight">C++ та C#</span>.
+            </p>
+            <p>
+                Зараз я фокусуюся на створенні чистих і швидких алгоритмів, а у вільний час займаюся 3D-моделюванням у <span class="highlight">Blender</span> та вивченням військової історії. 
+                Люблю складні завдання, де потрібно витиснути максимум продуктивності із заліза.
+            </p>
+        </section>
+
+        <section>
+            <h2>Технічні навички</h2>
+            <ul>
+                <li><strong>Програмування:</strong> C# (.NET), C++ (OpenGL), основи HTML5/CSS3.</li>
+                <li><strong>3D Графіка:</strong> Моделювання мешів, робота з текстурами та рендеринг у Blender.</li>
+                <li><strong>Залізо та Софт:</strong> Оптимізація Windows, налаштування BIOS, діагностика комплектуючих.</li>
+                <li><strong>Інструменти:</strong> Visual Studio 2022, VS Code, Git, Faceit AC.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Освіта та цілі</h2>
+            <p>
+                Постійно розвиваю навички в області дискретної математики та алгоритмів. 
+                Моя мета — розробка високонавантажених систем або участь у створенні масштабних ігрових проєктів, де важлива кожна мілісекунда виконання коду.
+            </p>
+        </section>
+
+        <div class="footer">
+            © 2026 Створено в рамках навчального завдання у VS Code
+        </div>
+    </div>
+
+</body>
+</html>
